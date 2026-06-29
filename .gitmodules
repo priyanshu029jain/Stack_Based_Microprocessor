@@ -1,0 +1,6 @@
+[submodule "LIFO"]
+	path = LIFO
+	url = https://github.com/priyanshu029jain/LIFO.git
+[submodule "Accumulator_based_cpu"]
+	path = Accumulator_based_cpu
+	url = https://github.com/priyanshu029jain/Accumulator_based_cpu.git
